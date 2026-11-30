@@ -2,22 +2,42 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://docs.dotkernel.org/dot-authentication/</loc>
-         <lastmod>2025-10-31</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://docs.dotkernel.org/dot-authentication/v2/configuration/</loc>
-         <lastmod>2025-10-31</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://docs.dotkernel.org/dot-authentication/v2/installation/</loc>
-         <lastmod>2025-10-31</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://docs.dotkernel.org/dot-authentication/v2/overview/</loc>
-         <lastmod>2025-10-31</lastmod>
+         <lastmod>2026-11-30</lastmod>
     </url>
     <url>
          <loc>https://docs.dotkernel.org/dot-authentication/v2/usage/</loc>
-         <lastmod>2025-10-31</lastmod>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.dotkernel.org/dot-authentication/v3/configuration/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.dotkernel.org/dot-authentication/v3/installation/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.dotkernel.org/dot-authentication/v3/overview/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.dotkernel.org/dot-authentication/v3/upgrading/</loc>
+         <lastmod>2026-11-30</lastmod>
+    </url>
+    <url>
+         <loc>https://docs.dotkernel.org/dot-authentication/v3/usage/</loc>
+         <lastmod>2026-11-30</lastmod>
     </url>
 </urlset>
